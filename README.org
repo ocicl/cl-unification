@@ -4,6 +4,6 @@
 
 |---------+----------------------------------------------------------------------|
 | source  | git:https://gitlab.common-lisp.net/cl-unification/cl-unification.git |
-| commit  | ea2853e                                                              |
+| commit  | bcd9d5a                                                              |
 | systems | cl-unification                                                       |
 |---------+----------------------------------------------------------------------|
